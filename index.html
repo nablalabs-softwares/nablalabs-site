@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nabla Labs</title>
+<meta name="claude:search" content="Site institucional da Nabla Labs, empresa de inteligência artificial, software e processamento de sinais. Página única com apresentação, serviços, frente de IA, método de trabalho, sobre a fundadora e contato. Visual de caderno de laboratório, com papel quadriculado, serifa editorial e logo em forma de nabla.">
+<meta name="description" content="Nabla Labs: inteligência artificial explicável, deep learning, software sob medida e processamento de sinais, com rigor de física.">
+<link rel="canonical" href="https://nablalabs.com.br/">
+<meta property="og:title" content="Nabla Labs">
+<meta property="og:description" content="Inteligência artificial, software e processamento de sinais com rigor de física.">
+<meta property="og:url" content="https://nablalabs.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#1F2A44">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231F2A44'/%3E%3Cg transform='translate(14 14) scale(.72)'%3E%3Cpath d='M10 16 H90 L50 86 Z' fill='none' stroke='%23F4EFE6' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M25.2 24.9 H74.8 L50 68.3 Z' fill='none' stroke='%23F4EFE6' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M38 32.3 H62 L50 53.3 Z' fill='%23E4572E'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Caderno de laboratório: papel, tinta e coral. Noite: tinta vira fundo. */
+:root{color-scheme:light dark;--paper:light-dark(#F4EFE6,#161E31);--card:light-dark(#FBF8F2,#1F2A44);--ink:light-dark(#1F2A44,#F4EFE6);--soft:light-dark(#3A4660,#C9D2DE);--mute:light-dark(#5B6B82,#A9B6C8);--line:light-dark(rgba(31,42,68,.2),rgba(244,239,230,.16));--gridl:light-dark(rgba(31,42,68,.06),rgba(244,239,230,.05));--coral:#E4572E;--link:light-dark(#B8431F,#F08A68);--deep:#1F2A44;--serif:Fraunces,Georgia,serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;background-image:linear-gradient(var(--gridl) 1px,transparent 1px),linear-gradient(90deg,var(--gridl) 1px,transparent 1px);background-size:24px 24px}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--coral);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.02em;margin:0}
+.eq{font-family:var(--mono)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:4px;font-weight:500;border:1px solid var(--ink)}
+.btn.main{background:var(--link);border-color:var(--link);color:#FBF8F2}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:24px;font-weight:500;letter-spacing:-.02em}
+nav{display:flex;align-items:center;gap:clamp(14px,3vw,28px);font-size:15px;flex-wrap:wrap}
+nav a:not(.btn):hover{color:var(--link)}
+nav .btn{min-height:44px;padding:10px 18px;background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media(max-width:620px){nav .hide{display:none}}
+</style>
+<header>
+<div class="wrap">
+<a class="brand" href="#topo" aria-label="Nabla Labs, início">
+<svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><path d="M10 16 H90 L50 86 Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M25.2 24.9 H74.8 L50 68.3 Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M38 32.3 H62 L50 53.3 Z" fill="#E4572E"/></svg>
+Nabla Labs
+</a>
+<nav aria-label="Seções">
+<a class="hide" href="#servicos">Serviços</a>
+<a class="hide" href="#ia">IA</a>
+<a class="hide" href="#metodo">Método</a>
+<a class="hide" href="#sobre">Sobre</a>
+<a class="btn" href="#contato">Fale comigo</a>
+</nav>
+</div>
+</header>
+
+<style>
+#topo{padding:clamp(48px,8vw,96px) 0 clamp(56px,8vw,104px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
+.hero .kicker{font-family:var(--mono);font-size:14px;color:var(--link)}
+.hero h1{font-size:clamp(40px,5.6vw,68px);line-height:1.05;margin:18px 0 22px}
+.hero p{font-size:19px;color:var(--soft);max-width:600px;margin:0 0 30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.field{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;justify-self:center}
+.field svg{width:100%;height:100%;display:block}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.field{max-width:380px}}
+</style>
+<section id="topo">
+<div class="wrap hero">
+<div>
+<span class="kicker">∇ inteligência artificial e software com rigor de física</span>
+<h1>Entendemos a estrutura do problema antes de escrever a primeira linha.</h1>
+<p>Inteligência artificial explicável, software sob medida e processamento de sinais para empresas que querem soluções bem fundamentadas, medidas e fáceis de manter.</p>
+<div class="cta">
+<a class="btn main" href="#contato">Falar sobre um projeto</a>
+<a class="btn" href="#servicos">Ver serviços</a>
+</div>
+</div>
+<div class="field" aria-hidden="true">
+<svg id="campo" viewBox="0 0 400 400"></svg>
+</div>
+</div>
+</section>
+
+<style>
+#servicos{background:var(--card);border-block:1px solid var(--line);padding:clamp(56px,8vw,96px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.head h2{font-size:clamp(32px,4vw,46px);line-height:1.1;max-width:720px}
+.head p{color:var(--mute);margin:0;max-width:380px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:12px}
+.card .eq{font-size:13px;color:var(--link)}
+.card h3{font-size:27px;line-height:1.15}
+.card p{margin:0;color:var(--soft);font-size:16px}
+.card ul{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.card li{font-family:var(--mono);font-size:13px;border:1px solid var(--line);border-radius:3px;padding:3px 8px;color:var(--mute)}
+</style>
+<section id="servicos">
+<div class="wrap">
+<div class="head">
+<h2>Três frentes, um mesmo método.</h2>
+<p>Projetos fechados, consultoria por hora ou prestação de serviços como PJ.</p>
+</div>
+<div class="cards" id="cards"></div>
+</div>
+</section>
+
+<style>
+#ia{padding:clamp(56px,8vw,96px) 0 0}
+.ia{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(28px,5vw,64px);align-items:start}
+.ia h2{font-size:clamp(32px,4vw,46px);line-height:1.1;margin-bottom:16px}
+.ia>div>p{color:var(--soft);margin:0}
+.ia ul{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:2px solid var(--ink)}
+.ia li{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.ia li b{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.2}
+.ia li span{color:var(--soft);font-size:16px}
+@media(max-width:860px){.ia{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.ia li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section id="ia">
+<div class="wrap ia">
+<div>
+<h2>Para quem já trabalha com IA.</h2>
+<p>Um olhar de fora, com base em física e estatística, para o seu time tirar dúvidas, validar modelos e ganhar confiança antes de colocar em produção.</p>
+</div>
+<ul id="ialist"></ul>
+</div>
+</section>
+
+<style>
+#metodo{padding:clamp(56px,8vw,96px) 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.step{padding:24px 24px 8px 0;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.step+.step{padding-left:24px}
+.step:last-child{border-right:0}
+.step .eq{font-size:22px;color:var(--coral)}
+.step h3{font-size:24px}
+.step p{margin:0;color:var(--soft);font-size:16px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.step:nth-child(2){border-right:0}.step:nth-child(3){padding-left:0}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}.step,.step+.step{padding-left:0;border-right:0;border-bottom:1px solid var(--line);padding-bottom:22px}}
+</style>
+<section id="metodo">
+<div class="wrap">
+<div class="head">
+<h2>Modelar antes de construir.</h2>
+<p>O mesmo raciocínio serve para uma onda acústica, uma API ou um classificador.</p>
+</div>
+<div class="steps" id="steps"></div>
+</div>
+</section>
+
+<style>
+#sobre{background:var(--deep);color:#F4EFE6;padding:clamp(56px,8vw,96px) 0}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.about h2{font-size:clamp(32px,4vw,46px);line-height:1.1;margin-bottom:22px}
+.about p{color:#C9D2DE;margin:0 0 16px;max-width:620px}
+.eqbox{border:1px solid rgba(244,239,230,.2);border-radius:4px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.eqbox .lbl{font-family:var(--mono);font-size:13px;color:#A9B6C8}
+.eqbox .big{font-family:var(--mono);font-size:clamp(18px,2.4vw,26px);color:#F4EFE6;overflow-wrap:anywhere}
+.facts{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:14px}
+.facts li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;border-top:1px solid rgba(244,239,230,.14);padding-top:12px;font-size:15px;color:#C9D2DE}
+.facts b{font-weight:500;color:#F4EFE6}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="sobre">
+<div class="wrap about">
+<div>
+<h2>Física de formação, código de profissão.</h2>
+<p>A Nabla Labs é a empresa de Isabela Assis Cardoso, física formada pela UFMG e desenvolvedora backend com cerca de seis anos construindo sistemas em produção, de plataformas de mensageria a serviços financeiros.</p>
+<p>Em paralelo, ela conclui o mestrado em acústica submarina no IEAPM, classificando sons subaquáticos com deep learning (redes neurais convolucionais) e machine learning (Random Forest e SVM), e explicando as decisões dos modelos com SHAP. É dessa mistura que vem o método: medir, modelar e só então construir.</p>
+<ul class="facts" id="facts"></ul>
+</div>
+<div class="eqbox">
+<span class="lbl">eq. 1 · equação da onda acústica</span>
+<span class="big">∇²p − (1/c²) ∂²p/∂t² = 0</span>
+<span style="font-size:15px;color:#C9D2DE">O ∇ mede como as coisas mudam. Aplicado duas vezes, vira o laplaciano ∇², presente na propagação do som, na difusão de calor e no processamento de imagens e sinais. É daí que surge o nome: Nabla.</span>
+</div>
+</div>
+</section>
+
+<style>
+#contato{padding:clamp(56px,8vw,104px) 0}
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
+.contact h2{font-size:clamp(34px,4.6vw,56px);line-height:1.05;margin-bottom:18px}
+.contact p{color:var(--soft);margin:0;max-width:560px}
+.mail{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.mail .lbl{font-family:var(--mono);font-size:13px;color:var(--mute)}
+.mail .addr{font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);overflow-wrap:anywhere}
+.mail .row{display:flex;gap:12px;flex-wrap:wrap}
+.mail button{font:inherit;font-size:15px;cursor:pointer;background:none;color:var(--ink)}
+#copied{font-size:14px;color:var(--mute);min-height:20px}
+.li{font-size:17px;color:var(--link);border-bottom:1px solid currentColor;align-self:flex-start;overflow-wrap:anywhere}
+footer a:hover{color:var(--link)}
+@media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contato">
+<div class="wrap contact">
+<div>
+<h2>Tem um problema que merece ser bem modelado?</h2>
+<p>Conte em poucas linhas o contexto, os dados que você tem e o prazo. Respondo em até dois dias úteis com próximos passos ou uma conversa de 30 minutos, sem custo.</p>
+</div>
+<div class="mail">
+<span class="lbl">e-mail</span>
+<span class="addr" id="addr">contato@nablalabs.com.br</span>
+<div class="row">
+<a class="btn main" href="mailto:contato@nablalabs.com.br?subject=Projeto%20com%20a%20Nabla%20Labs">Escrever e-mail</a>
+<button class="btn" id="copy" type="button">Copiar endereço</button>
+</div>
+<span id="copied" role="status"></span>
+<span class="lbl">linkedin</span>
+<a class="li" href="https://www.linkedin.com/company/nablalabs" target="_blank" rel="noopener">linkedin.com/company/nablalabs ↗</a>
+</div>
+</div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:28px 0 36px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+<footer>
+<div class="wrap">
+<span>© <span id="ano">2026</span> Nabla Labs · Isabela Assis Cardoso LTDA</span>
+<span>Atendimento remoto, Brasil e exterior · <a href="https://www.linkedin.com/company/nablalabs" target="_blank" rel="noopener">LinkedIn</a></span>
+</div>
+</footer>
+
+<script>
+{
+const services=[
+ {eq:'∇f · IA',t:'Inteligência artificial explicável',d:'Machine learning e deep learning, de árvores de decisão a redes neurais convolucionais, com validação honesta, métricas certas para o problema e interpretabilidade para entender o que o modelo decide.',tags:['PyTorch','CNNs','scikit-learn','SHAP']},
+ {eq:'∇ · software',t:'Software sob medida',d:'Backends, APIs e integrações do desenho da arquitetura à produção, com testes, observabilidade e código limpo e escalável, que a sua empresa consegue manter.',tags:['Ruby on Rails','Node.js','TypeScript','Python']},
+ {eq:'∇² · sinais',t:'Processamento de sinais e áudio',d:'Extração de atributos, espectrogramas e classificação de áudio e sinais acústicos, inclusive com CNNs sobre espectrogramas, com base em pesquisa em acústica submarina.',tags:['FFT','espectrogramas','áudio','acústica']}
+];
+const ia=[
+ ['Avaliação de modelos','Revisão de dados, validação e métricas: o modelo aprendeu o problema ou só o conjunto de teste?'],
+ ['Explicabilidade','SHAP e análise de atributos para mostrar a clientes e reguladores por que o modelo decide o que decide.'],
+ ['Áudio e voz','Coleta, rotulagem e modelos para sinais sonoros, de espectrogramas a CNNs, incluindo calibração para o hardware.'],
+ ['Do notebook à produção','APIs e pipelines para o modelo sair do experimento e rodar com testes e monitoramento.']
+];
+const steps=[
+ {eq:'∂/∂x',t:'Entender',d:'Conversa de diagnóstico: o que muda, o que importa e como vamos medir sucesso.'},
+ {eq:'f(x)',t:'Modelar',d:'Desenho da solução e dos dados antes do código, com riscos e alternativas na mesa.'},
+ {eq:'∫ dt',t:'Construir',d:'Entregas curtas e funcionando, documentadas e com testes desde o início.'},
+ {eq:'‖ε‖',t:'Medir',d:'Métricas acordadas no início, comparadas no fim. Ajuste guiado por evidência.'}
+];
+const facts=[
+ ['Formação','Física pela UFMG; mestrado em acústica submarina (IEAPM)'],
+ ['Experiência','~6 anos em backend, produtos em produção'],
+ ['Pesquisa','Deep learning (CNN) e machine learning (Random Forest e SVM) para sons subaquáticos, com SHAP'],
+ ['Idiomas','Português e inglês']
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('cards').innerHTML=services.map(s=>`<article class="card"><span class="eq">${esc(s.eq)}</span><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><ul>${s.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></article>`).join('');
+document.getElementById('ialist').innerHTML=ia.map(i=>`<li><b>${esc(i[0])}</b><span>${esc(i[1])}</span></li>`).join('');
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><span class="eq">${esc(s.eq)}</span><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></div>`).join('');
+document.getElementById('facts').innerHTML=facts.map(f=>`<li><b>${esc(f[0])}</b><span>${esc(f[1])}</span></li>`).join('');
+document.getElementById('ano').textContent=new Date().getFullYear();
+
+/* Campo: curvas de nível em forma de ∇ convergindo para o mínimo coral, com setas de −∇f */
+const svg=document.getElementById('campo');
+const ns='http://www.w3.org/2000/svg';
+const add=(tag,attrs)=>{const e=document.createElementNS(ns,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);svg.appendChild(e);return e};
+const cx=200,cy=212;
+const tri=s=>{const w=170*s,top=cy-118*s,bot=cy+128*s;return `M${cx-w} ${top} H${cx+w} L${cx} ${bot} Z`};
+const ink=getComputedStyle(document.body).color;
+const levels=[1,.84,.69,.55,.42,.3];
+levels.forEach((s,i)=>add('path',{d:tri(s),fill:'none',stroke:'currentColor','stroke-width':i===0?5:2.2,'stroke-linejoin':'round',opacity:i===0?1:.55-i*.05}));
+add('path',{d:tri(.18),fill:'#E4572E'});
+const pts=[[60,60],[340,60],[110,150],[290,150],[200,52],[160,250],[240,250]];
+pts.forEach(([x,y])=>{const dx=cx-x,dy=(cy-8)-y,l=Math.hypot(dx,dy),u=[dx/l,dy/l],len=26;
+ add('line',{x1:x,y1:y,x2:x+u[0]*len,y2:y+u[1]*len,stroke:'#E4572E','stroke-width':2,'stroke-linecap':'round'});
+ const hx=x+u[0]*len,hy=y+u[1]*len,px=-u[1],py=u[0];
+ add('path',{d:`M${hx} ${hy} L${hx-u[0]*7+px*4} ${hy-u[1]*7+py*4} L${hx-u[0]*7-px*4} ${hy-u[1]*7-py*4} Z`,fill:'#E4572E'});
+ add('circle',{cx:x,cy:y,r:2.6,fill:'currentColor'});
+});
+svg.style.color='var(--ink)';
+
+const btn=document.getElementById('copy'),msg=document.getElementById('copied');
+btn.addEventListener('click',async()=>{const a=document.getElementById('addr').textContent;
+ try{await navigator.clipboard.writeText(a);msg.textContent='Endereço copiado.'}catch(e){msg.textContent='Não deu para copiar. O endereço é '+a+'.'}});
+}
+</script>
+</body>
+</html>
